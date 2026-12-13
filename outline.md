@@ -16,9 +16,9 @@ A shorter book that gets to the point: 35,000 to 45,000 words, roughly 150 pages
 
 **Act two, building the thing (Chapters 4 to 6).** Pictures, the personal system, the receipts, the drift, and the circle. The book gets warmer when the story widens from Brian alone to the people around him.
 
-**Act three, hope that outlives you (Chapter 7 and the Conclusion).** Mom's last month, the house closing, the last smile, and the star word. The Warnock framing resolves what "the win" means. The book turns outward to the reader.
+**Act three, the practice turns outward (Chapter 7 and the Conclusion).** The practice starts reaching other people. Pictures comes true, the ripple spreads in ways you rarely see, and the hardest case, when there's no win, gets its answer. The book turns outward to the reader.
 
-**The frame.** The introduction shows the paper star and the word "hope" but holds back Mom's story. Chapter 7 pays it off: the reader learns the star arrived about a week after she died, and the opening scene changes meaning in hindsight.
+**The frame.** The introduction shows the paper star and the word "hope" but holds back when it arrived. Chapter 7 pays it off in a page or two: the star came about a week after Mom died, someone else's hope reaching you when you needed it. The book is not a tribute to Mom; she appears as one strand of the ripple.
 
 ---
 
@@ -58,9 +58,15 @@ Why not alone. The trusted circle and David's "it's not dangerous, just uncomfor
 *Pull from:* long-version Chapter 9
 
 ## Chapter 7: Hope Forward
-Being and doing, recovery, and the renewal loop. The long game. Then Mom's last month, the house closing, the last smile, and the full story of the star word. Her kindness practice and the mural. Warnock: the tomb does not get the last word.
+The practice turns outward. Every section answers one question: how does this practice reach beyond me?
 
-*Pull from:* long-version Chapters 10, 12, 13, and 14
+- **The shift.** The practice started out serving one person at 5 am and began reaching other people without a plan. The renewal loop explains why: giving hope outward creates meaning, meaning restores what rest alone can't, and you can only give what you've rebuilt.
+- **Pictures comes true.** The harness closing in Orlando and the golf game closing in on 80. The cause from Chapter 4 was always about the people in the photograph.
+- **The ripple you rarely see.** Sandra finding the mural, Marsha finding the Warnock interview, the Substack reader applying the practice, the workshops with Michaele. Mom appears as one strand: her kindness practice as hope turned outward over a lifetime. The star pays off in a page or two, as the moment someone else's hope reached you when you needed it.
+- **When there's no win.** Dad's Alzheimer's and situations where the outcome can't change. Hope released into other people doesn't need a receipt. Warnock's line lands here, once.
+- **The infinite game.** The practice never ends because the people it serves keep going. Hands off to the conclusion.
+
+*Pull from:* long-version Chapters 10, 12, 13, and 14; blog-posts/what-hope-looks-like-when-there-is-no-win.md
 
 ## Conclusion: Build Yours
 The invitation. Your keyword, your system, your circle, your pictures. Hope is not a feeling. It's a practice worth building, and it starts wherever you are.
