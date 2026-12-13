@@ -18,7 +18,7 @@ Answer as much or as little as feels right for each question. Some will unlock a
 2. What was your mother's condition at that point? What did it feel like to be in that season with her?
 3. When did you first connect the word "hope" to your health journey? Was it immediate or did it come later?
 4. ✓ What did the doctor's visit look like — the one that made things very clear? What did the doctor say? What did you feel in that moment?
-5. ✓ What was the exact decision you made? How did you frame it to yourself at the time?
+5. What was the exact decision you made? How did you frame it to yourself at the time?
 6. ✓ Who did you tell first about the decision? What was their reaction?
 
 ---
@@ -28,10 +28,10 @@ Answer as much or as little as feels right for each question. Some will unlock a
 ### Chapter 1: The Lie We Tell Ourselves About Hope
 
 7. ✓ How many times had you tried to make a significant health change before this one? What happened each time?
-8. ✓ What did your inner critic sound like in those previous attempts? What did it tell you?
+8. What did your inner critic sound like in those previous attempts? What did it tell you?
 9. ✓ Was there a specific moment — a rock bottom, a wake-up call, a quiet realization — that felt different from the attempts before?
 10. ✓ What did hope mean to you before this journey? How has that definition changed?
-11. ✓ When you first heard or read about Snyder's Hope Theory, what resonated? What surprised you?
+11. When you first heard or read about Snyder's Hope Theory, what resonated? What surprised you?
 
 ### Chapter 2: What Hope Actually Is
 
@@ -45,11 +45,11 @@ Answer as much or as little as feels right for each question. Some will unlock a
 16. What did you learn from Keep Sharp that changed how you thought about your health choices?
 17. Did you notice a change in how you felt mentally and cognitively as the physical transformation progressed? What did that feel like?
 18. How did sleep become part of the practice? Was that intentional from the start or did you discover its importance along the way?
-19. ✓ What role did nutrition play — specifically intermittent fasting? How did you arrive at that approach?
+19. What role did nutrition play — specifically intermittent fasting? How did you arrive at that approach?
 
 ### Chapter 4: The Foundation You're Already Standing On
 
-20. ✓ How did the Agile Best Self framework come to exist? What problem were you and Michaele trying to solve?
+20. How did the Agile Best Self framework come to exist? What problem were you and Michaele trying to solve?
 21. ✓ Which of the 12 Agile Best Self principles showed up most powerfully in this journey — and when?
 22. ✓ What does Jeff Sutherland's work mean to you personally, beyond the professional context?
 23. ✓ What did Jesse Fewell capture in Chapter 7 of Untapped Agility that felt true about you?
@@ -71,8 +71,8 @@ Answer as much or as little as feels right for each question. Some will unlock a
 ### Chapter 6: Purpose — Find Your Why and Make It a Keyword
 
 31. ✓ Tell me the full story of how "Pictures" became your keyword. Was there a specific moment it arrived?
-32. ✓ Describe a specific morning when the word "Pictures" saved you. What was happening and what did the word do?
-33. ✓ When you picture the photographs that will outlive you, what do you see specifically? Who is in them?
+32. Describe a specific morning when the word "Pictures" saved you. What was happening and what did the word do?
+33. When you picture the photographs that will outlive you, what do you see specifically? Who is in them?
 34. ✓ What future moment are you most hoping toward right now?
 35. ✓ What would you tell someone who can't find their keyword? What question would you ask them?
 
@@ -88,25 +88,25 @@ Answer as much or as little as feels right for each question. Some will unlock a
 ### Chapter 8: Mastery — Measuring What Actually Matters
 
 42. Describe the moment you noticed the plateau. What did you feel? What did you do?
-43. ✓ When did you first shift your focus from weight to lean muscle mass? Who or what led you there?
-44. ✓ What did it feel like to realize the scale had been lying to you about your own progress?
-45. ✓ What metrics matter most to you now — and how did you arrive at them?
-46. ✓ Have you taken the Hope Scale? If so, what did you learn about yourself?
+43. When did you first shift your focus from weight to lean muscle mass? Who or what led you there?
+44. What did it feel like to realize the scale had been lying to you about your own progress?
+45. What metrics matter most to you now — and how did you arrive at them?
+46. Have you taken the Hope Scale? If so, what did you learn about yourself?
 
 ### Chapter 9: You Can't Build It Alone
 
-47. ✓ Describe your relationship with your doctor in the context of this journey. What has that partnership looked like?
-48. ✓ Who are the people at the gym who became part of the fabric of the habit? Tell me about one of them.
-49. ✓ How has your wife supported this journey without inserting control? Can you give a specific example?
+47. Describe your relationship with your doctor in the context of this journey. What has that partnership looked like?
+48. Who are the people at the gym who became part of the fabric of the habit? Tell me about one of them.
+49. How has your wife supported this journey without inserting control? Can you give a specific example?
 50. ✓ Was there a moment when you needed your circle and they showed up? What happened?
-51. ✓ Was there a moment when you needed your circle and they weren't there? What did that teach you?
-52. ✓ Who else belongs in your trusted circle that we haven't talked about yet?
+51. Was there a moment when you needed your circle and they weren't there? What did that teach you?
+52. Who else belongs in your trusted circle that we haven't talked about yet?
 
 ### Chapter 10: The Two Sides of the Practice
 
 53. What was the hardest thing to give up — alcohol, sugar, something else? What made it hard?
 54. How did you reframe reduction as protection rather than deprivation? Was there a specific moment that shift happened?
-55. ✓ Describe a recovery ritual that matters to you — the hot tub, a rest day, something else. What does it feel like?
+55. Describe a recovery ritual that matters to you — the hot tub, a rest day, something else. What does it feel like?
 56. Have you ever pushed too hard and paid a price for it? What happened and what did you learn?
 57. What does Principle 8 — being more over doing more — actually look like in your daily life?
 
@@ -135,7 +135,7 @@ Answer as much or as little as feels right for each question. Some will unlock a
 
 ### Chapter 13: Hope Forward
 
-71. ✓ Tell me about your father's Alzheimer's journey. What was it like to watch? What did it teach you about presence and legacy?
+71. Tell me about your father's Alzheimer's journey. What was it like to watch? What did it teach you about presence and legacy?
 72. Tell me about your mother's final months. What was that season like for your family?
 73. ✓ What does it mean to be the oldest of four children in your family? What does that role carry?
 74. ✓ What do you want your children to say about you when they look at old photographs with their own children?
