@@ -24,7 +24,7 @@ I told my wife. She was supportive, but it wasn't a big event or anything. I'm n
 
 ---
 
-## #6a — The Internal Debate on the Drive Home (Extended Capture, April 12, 2026)
+## #154 — The Internal Debate on the Drive Home (Extended Capture, April 12, 2026)
 
 The inner critic's position on that two-hour drive was clear and honest. It was a huge ask. You've failed many times before. What makes you think you can do it this time? You may just be destined to go the way your father did. You have no idea how to do this and sustain it.
 
@@ -927,7 +927,7 @@ It helped lean into the discomfort more effectively and build coping strategies 
 *David should be added to the named inner circle. Almost exactly the same age. Thursday afternoon coffees when possible. "It's not dangerous, just uncomfortable" — attribute to David.*
 
 ---
-## #32 — How has your math and computer science background shaped the hope practice?
+## #156 — How has your math and computer science background shaped the hope practice?
 
 The analytical mindset and the hope practice are more related than they might appear. In the job, the work involves coaching Scrum teams and using data to inform advice. The approach to health measurements works the same way.
 
@@ -949,7 +949,7 @@ Nothing symbolic about the name — it's just a really nice gym with a lot of co
 *Notes for writing: Don't overreach for symbolism where none exists. The gym is a well-equipped, comfortable environment that makes showing up easier. That's the environment design principle from Clear — not a metaphor, just a good practical choice.*
 
 ---
-## #86a — Who are you quietly writing this for?
+## #157 — Who are you quietly writing this for?
 
 I'm writing this for my dad.
 
@@ -1005,7 +1005,7 @@ That permission is itself a hope practice. It trusts the people in the room. It 
 *Notes for writing: This is the moment referenced in the Introduction — the February 2026 church meeting that crystallized the decision to write publicly about the hope practice. "Fewer than 20 familiar faces" doing quiet acts from conviction. Pastor Julie's phrase is worth capturing verbatim: "Do what feels right to you." That's not a cop-out — it's a trust. The community responding to real adversity in the world, not with a program but with presence and permission. Political framing note: name the emotional weight without partisan attribution. The adversity was real. The community's response was hope in action. That's the story.*
 
 ---
-## #7 — What was the doctor's visit like?
+## #4 — What was the doctor's visit like?
 
 Dr. Lee didn't make a speech. He just tapped his finger on the computer screen where the body weight measurement was displayed — pointing to the obvious fact that it was the highest recorded in the medical record. No judgment felt. Just a finger on a number that mattered. We didn't need labs to understand that something needed to change. The labs came after the appointment anyway, and the additional data confirmed what the finger had already said: not a healthy puppy.
 
@@ -1016,7 +1016,7 @@ A few days later came the drive with Jacob. By then the emotion had quieted. Rat
 *Notes for writing: The sequence is important: doctor visit → anger on the first drive home → quiet and rational thought by the Jacob drive. The anger was the first honest response. The decision came after the anger had run its course and rational thought had space to work. Dr. Lee's gesture — one finger on one number — is one of the most economical moments in the book. No lecture, no program, no shame. Just the fact. The body weight was the highest in the medical record. That was enough. The two-hour drive with Jacob was not the beginning of the emotion — it was the beginning of the response. The emotion had already done its work.*
 
 ---
-## #5 — Did the "gift to the family" framing make it easier to commit?
+## #158 — Did the "gift to the family" framing make it easier to commit?
 
 It didn't make the commitment easier — but it absolutely helped build consistency in the effort.
 
@@ -1025,7 +1025,7 @@ They will love and support no matter what. That's not in question. The gift was 
 *Notes for writing: The distinction here is important and honest. The framing didn't lower the barrier to starting — the decision on the two-hour drive did that. What it did was sustain the effort through the hard mornings and the plateaus. "They will love and support me no matter what" — that's the unconditional nature of the relationship that makes the gift meaningful. The practice isn't earned love. It's love expressed back, through action, over time. This connects directly to question 74: the photographs, the presence, the cherishing of every moment. The gift is showing up fully for the people who show up fully for you.*
 
 ---
-## #8 — How has Debby's role in the practice evolved?
+## #159 — How has Debby's role in the practice evolved?
 
 Her role has changed in a beautiful way. She has developed her own consistency getting to the gym.
 
@@ -1036,7 +1036,7 @@ They have been supporting one another by inspiring one another. They have a lot 
 *Notes for writing: This is one of the warmest moments in the book. The practice that began as a private decision on a two-hour drive home — without telling Debby much, not wanting to alarm her, not sure she believed it would hold — has become something they are building together. She didn't just witness the practice. She joined it. The gym floor kiss is the receipt of that transformation. It belongs somewhere in the book — possibly the Conclusion or Chapter 9 (trusted circle) — as evidence that the practice doesn't just change the person building it. It changes the people around them too. That's the second-level impact made visible in the most personal way possible.*
 
 ---
-## #8 — How has Debby's role in the practice evolved?
+## #159 — How has Debby's role in the practice evolved?
 
 Her role has changed in a beautiful way. She has developed her own consistency in getting to the gym.
 
@@ -1047,7 +1047,7 @@ They have been supporting one another by inspiring one another. There is a lot t
 *Notes for writing: This is one of the warmest moments in the entire book. The practice that began as a solo decision on a two-hour drive has become something shared. Debby went from quietly skeptical to showing up consistently herself. The gym floor kiss is specific and vivid — use it. It's the kind of detail that makes the reader feel something. The practice didn't just change Brian. It created something between them. That's the Renewal Loop in a marriage: contribution fueling recovery, recovery fueling contribution, the loop running between two people who are both building something. This belongs in Chapter 9 (the trusted circle) and possibly the Conclusion.*
 
 ---
-## #10 — When did the inner advocate start winning more often?
+## #160 — When did the inner advocate start winning more often?
 
 The practice really started to take hold after fighting through a few of those days where going to the gym was the last thing wanted — and going anyway and doing the work. The Pictures keyword was huge in those moments, so the shift clearly came after it was established.
 
@@ -1056,7 +1056,7 @@ Now the inner critic knows better than to pick a fight. It only finds an opening
 *Notes for writing: "The inner critic knows better than to pick a fight" is one of the most satisfying lines in the book. It names a real shift — not the elimination of the inner critic, but the establishment of a track record that makes the inner critic's arguments harder to sustain. The advocate has receipts. The critic knows it. The earbuds detail connects directly to One Dead Earbud Away — small environmental friction as the inner critic's last reliable weapon. Close the gap and the critic loses its opening. This belongs in Chapter 5 (inner critic) and Chapter 7 (environment design).*
 
 ---
-## #6 — What did Debby actually think that day? Has she ever told you?
+## #161 — What did Debby actually think that day? Has she ever told you?
 
 She has never said it out loud. But her actions spoke volumes — helping with healthy choices, making great meals at home.
 
@@ -1220,7 +1220,7 @@ That is not a small nudge. That is not an app and a goal weight. That is a decis
 
 ---
 
-## #11 — What was the hardest part of the first 30 days?
+## #162 — What was the hardest part of the first 30 days?
 
 Two hard things, not one.
 
@@ -1234,7 +1234,7 @@ By the end of the first 30 days, both hard things had softened. Early results we
 
 ---
 
-## #19 — What role did food play — was it the hardest variable to change?
+## #163 — What role did food play — was it the hardest variable to change?
 
 Food was not as hard as expected. The focus landed on when to eat rather than what — intermittent fasting, specifically delaying breakfast and stopping food after dinner. The Simple app tracked both food and hydration, which helped make better choices, often working subconsciously rather than through constant discipline. Logging created awareness without requiring willpower at every meal.
 
@@ -1246,7 +1246,7 @@ The thing actually missed: a bowl of cereal before bed, one or two nights a week
 
 ---
 
-## #20 — Was there a moment when someone close to you noticed the change before you did?
+## #164 — Was there a moment when someone close to you noticed the change before you did?
 
 No — the metrics were running from the beginning, including daily weigh-ins. The data was visible long before anyone else could see it. It took roughly 30 pounds before people outside the home noticed.
 
@@ -1258,7 +1258,7 @@ The instinct was to share everything. Maybe a bit much in retrospect. But the de
 
 ---
 
-## #33 — What does a bad day look like now versus what it looked like before the practice?
+## #165 — What does a bad day look like now versus what it looked like before the practice?
 
 Before the practice, a bad day had real weight — the kind that could derail a week. Now a bad day is a workout that didn't go well, a poor night of sleep, or a small body pain. At 60, those things happen. They are expected, not catastrophic.
 
@@ -1271,7 +1271,7 @@ The Sunday Scaries show up occasionally too. The practice doesn't eliminate ever
 
 ---
 
-## #43 — Was there a time you waited for hope to arrive instead of building it? What happened?
+## #166 — Was there a time you waited for hope to arrive instead of building it? What happened?
 
 2020. The pandemic hit in March and the news became a constant. Watched a lot of it those first several months, waiting for something good to happen. Nothing good came. It just became the new normal — not a decision, not a dramatic collapse, just a slow drift into expecting nothing. That's the part nobody warns you about. Hope doesn't leave in a moment. It just stops showing up and you stop noticing.
 
@@ -1285,7 +1285,7 @@ It doesn't work that way.
 
 ---
 
-## #44 — What does it feel like physically when hope is absent? Can you describe the absence?
+## #167 — What does it feel like physically when hope is absent? Can you describe the absence?
 
 Most things feel heavy. Even good moments feel a little muted — like the signal is coming through but something is turned down. And there is almost no space between a stimulus and a reaction. Not much deep thought. Just skip straight to the response.
 
@@ -1295,7 +1295,7 @@ The pandemic was full of those moments. Someone said there was a run on toilet p
 
 ---
 
-## #45 — What was the cost of living without a hope practice for as long as you did?
+## #168 — What was the cost of living without a hope practice for as long as you did?
 
 Higher than it should have been. Much higher.
 
@@ -1309,7 +1309,7 @@ The loneliness made it worse. No practice, no circle, no receipts to push back a
 
 ---
 
-## #46 — If you could go back and tell yourself one thing before the journey started, what would it be?
+## #169 — If you could go back and tell yourself one thing before the journey started, what would it be?
 
 You have everything you need. You have people to support you, the know-how to get started, and permission to fail and get back up.
 
@@ -1321,7 +1321,7 @@ Nobody hands you those things. You find out they were true all along.
 
 ---
 
-## #47 — Who did you think this journey was for when you started? Who do you think it is for now?
+## #170 — Who did you think this journey was for when you started? Who do you think it is for now?
 
 At the start it was about me. Getting my own act together. The doctor's visit made that clear — this was personal and urgent and there was no dressing it up as anything else.
 
@@ -1331,7 +1331,7 @@ Now the practice is about helping others. Some of them I can see. Most I cannot.
 
 ---
 
-## #48 — What would your life look like today if you had never started?
+## #171 — What would your life look like today if you had never started?
 
 I wonder about that sometimes. The honest answer: diabetes would likely be running my life by now. Constant testing, medical visits, rules about what I could and couldn't eat. A body managing a condition instead of building toward something.
 
@@ -1343,7 +1343,7 @@ The relationships would have felt it too. Hard to show up fully for the people w
 
 ---
 
-## #49 — What is the one thing you want every reader to walk away believing that they didn't believe before they opened the book?
+## #172 — What is the one thing you want every reader to walk away believing that they didn't believe before they opened the book?
 
 That's easy. You can do hard things if the why is important enough.
 
@@ -1355,7 +1355,7 @@ The inner critic was wrong. It usually is.
 
 ---
 
-## #51 — What does hope feel like now when it arrives?
+## #173 — What does hope feel like now when it arrives?
 
 Like inspiration, except bigger.
 
@@ -1367,7 +1367,7 @@ The body signals it before the mind catches up. Sometimes it feels like tears co
 
 ---
 
-## #52 — What do you know now about self-discipline that you wish you had understood earlier?
+## #174 — What do you know now about self-discipline that you wish you had understood earlier?
 
 You don't have to be perfect. Just build consistency and don't beat yourself up for a bad day.
 
@@ -1379,7 +1379,7 @@ The Simple app tracked it. Storing the data took the emotion out of the assessme
 
 ---
 
-## #55 — What would you say to someone who believes hope is only for optimists or people of faith?
+## #175 — What would you say to someone who believes hope is only for optimists or people of faith?
 
 Hope is available in abundant supply if you prepare yourself to receive it and share it forward.
 
@@ -1391,7 +1391,7 @@ That's it. That's the whole thing.
 
 ---
 
-## #6b — What did you believe about people who successfully changed their lives before you became one of them?
+## #155 — What did you believe about people who successfully changed their lives before you became one of them?
 
 Assumed they spent an inordinate amount of time and money — personal trainers, special food, resources most people don't have in abundance. It felt like a different category of person living a different category of life.
 

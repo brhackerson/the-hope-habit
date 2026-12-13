@@ -380,3 +380,58 @@ The specific scenario: waking at 4:30am to use the bathroom, not wanting to go b
 
 *Total questions: 153*
 *Last updated: June 19, 2026*
+
+---
+
+## New Questions — Added December 12, 2026 (Reconciliation)
+
+*These numbers cover answers in personal-stories.md that had been filed under a number belonging to a different prompt. Each answer now carries its own number.*
+
+154. ✓ Describe the internal debate on the drive home in as much detail as you can (extended capture).
+
+155. ✓ What did you believe about people who successfully changed their lives before you became one of them?
+
+156. ✓ How has your math and computer science background shaped the hope practice?
+
+157. ✓ Who are you quietly writing this for?
+
+158. ✓ Did the "gift to the family" framing make it easier to commit?
+
+159. ✓ How has Debby's role in the practice evolved?
+
+160. ✓ When did the inner advocate start winning more often?
+
+161. ✓ What did Debby actually think that day? Has she ever told you?
+
+162. ✓ What was the hardest part of the first 30 days?
+
+163. ✓ What role did food play — was it the hardest variable to change?
+
+164. ✓ Was there a moment when someone close to you noticed the change before you did?
+
+165. ✓ What does a bad day look like now versus what it looked like before the practice?
+
+166. ✓ Was there a time you waited for hope to arrive instead of building it? What happened?
+
+167. ✓ What does it feel like physically when hope is absent? Can you describe the absence?
+
+168. ✓ What was the cost of living without a hope practice for as long as you did?
+
+169. ✓ If you could go back and tell yourself one thing before the journey started, what would it be?
+
+170. ✓ Who did you think this journey was for when you started? Who do you think it is for now?
+
+171. ✓ What would your life look like today if you had never started?
+
+172. ✓ What is the one thing you want every reader to walk away believing that they didn't believe before they opened the book?
+
+173. ✓ What does hope feel like now when it arrives?
+
+174. ✓ What do you know now about self-discipline that you wish you had understood earlier?
+
+175. ✓ What would you say to someone who believes hope is only for optimists or people of faith?
+
+---
+
+*Total questions: 175*
+*Last updated: December 12, 2026*

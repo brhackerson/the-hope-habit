@@ -21,7 +21,7 @@ What each chapter in `outline.md` still needs before drafting. Most material alr
 
 ## By Chapter
 
-**Introduction.** No draft. Raw material exists: star word captures (#1, #123, Epiphany Sunday wildcards), doctor's visit (#4, #7, #12), world context notes. Open item: the privilege and access paragraph (see research/privilege-and-access-note.md).
+**Introduction.** No draft. Raw material exists: star word captures (#1, #123, Epiphany Sunday wildcards), doctor's visit (#4, #12), world context notes. Open item: the privilege and access paragraph (see research/privilege-and-access-note.md).
 
 **Chapter 1: Hope Is Something You Do.** Nothing missing. Merge and trim long-version Chapters 1 and 2.
 
@@ -33,8 +33,8 @@ What each chapter in `outline.md` still needs before drafting. Most material alr
 
 **Chapter 5: Build It and Measure It.** Material exists: long-version Chapter 7, April 23 scan wildcard, dumbbell stories (#58, #59), and posts save-your-receipts, before-hope-drifts, metrics-evolution-idea, one-dead-earbud. Needs current receipts.
 
-**Chapter 6: You Can't Build It Alone.** Never drafted, but mostly assembly from posts you-cant-build-it-alone, why-not-alone-idea, tuning-the-instrument-idea, reclaiming-my-time-idea, plus #50 and #8.
+**Chapter 6: You Can't Build It Alone.** Never drafted, but mostly assembly from posts you-cant-build-it-alone, why-not-alone-idea, tuning-the-instrument-idea, reclaiming-my-time-idea, plus #50 and #159.
 
 **Chapter 7: Hope Forward.** The biggest gaps. Needs the renewal-loop story, the Substack reader story, a workshop or talk story, and #71. Treat breaking 80 as the horizon, not a finish line. Existing material: harness wildcard, Mom's kindness practice, the mural, Warnock, hope as renewable fuel, and posts what-hope-looks-like-when-there-is-no-win, spreading-receiving-hope-idea, hopes-infinite-loop.
 
-**Conclusion.** No draft. Strong base in answers #49 and #82.
+**Conclusion.** No draft. Strong base in answers #172 and #82.
